@@ -6,6 +6,12 @@ A modern, responsive, and visually engaging gym website designed to deliver a pr
 
 ---
 
+## 🌐 Live Demo
+
+🚀 **[Visit IRONVAULT FITNESS](https://john866-web.github.io/ironvault-gym/)**
+
+---
+
 ## 🌟 Overview
 
 IRONVAULT FITNESS is a premium gym landing page built using modern frontend technologies.
@@ -132,12 +138,6 @@ code .
 **4. Run the website**
 
 Open `index.html` in your browser or use the VS Code Live Server extension.
-
----
-
-## 🌐 Live Demo
-
-🚀 **[Visit IRONVAULT FITNESS](https://john866-web.github.io/ironvault-gym/)**
 
 ---
 
