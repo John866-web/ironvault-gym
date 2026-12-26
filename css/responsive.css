@@ -1,0 +1,413 @@
+
+/* =========================================
+   IRONVAULT FITNESS
+   RESPONSIVE DESIGN
+========================================= */
+
+
+/* LARGE LAPTOPS */
+
+@media (max-width: 1200px) {
+
+    .header {
+        padding: 0 5%;
+    }
+
+    .section {
+        padding: 90px 7%;
+    }
+
+    .hero {
+        padding: 60px 7%;
+    }
+
+    .trial {
+        padding: 90px 7%;
+    }
+
+    nav {
+        gap: 18px;
+    }
+
+    .program {
+        height: 400px;
+    }
+
+    .trainer img {
+        height: 320px;
+    }
+
+}
+
+
+/* TABLETS */
+
+@media (max-width: 992px) {
+
+    .header {
+        height: 75px;
+    }
+
+    .menu-toggle {
+        display: block;
+    }
+
+    nav {
+        position: absolute;
+
+        top: 75px;
+        left: 0;
+
+        width: 100%;
+
+        display: none;
+        flex-direction: column;
+        align-items: stretch;
+
+        gap: 0;
+
+        padding: 15px 6% 25px;
+
+        background: #151713;
+        border-bottom: 1px solid var(--border);
+    }
+
+    nav.active {
+        display: flex;
+    }
+
+    nav a {
+        padding: 14px 0;
+
+        border-bottom: 1px solid var(--border);
+
+        font-size: 11px;
+    }
+
+    nav .nav-cta {
+        margin-top: 12px;
+        padding: 14px;
+        text-align: center;
+    }
+
+    .hero {
+        min-height: 680px;
+        height: auto;
+    }
+
+    .hero h1 {
+        font-size: clamp(75px, 12vw, 115px);
+    }
+
+    .two-col {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+    .programs {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .program.large {
+        grid-column: span 2;
+    }
+
+    .trainers {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .pricing {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .price-card:last-child {
+        grid-column: span 2;
+    }
+
+    .trial {
+        grid-template-columns: 1fr;
+        gap: 40px;
+    }
+
+    .faq {
+        grid-template-columns: 1fr;
+        gap: 35px;
+    }
+
+}
+
+
+/* MOBILE DEVICES */
+
+@media (max-width: 600px) {
+
+    body {
+        font-size: 13px;
+    }
+
+    .announcement {
+        height: 30px;
+        font-size: 7px;
+        letter-spacing: 0.7px;
+        gap: 5px;
+    }
+
+    .header {
+        height: 68px;
+        padding: 0 5%;
+    }
+
+    .brand-icon {
+        width: 35px;
+        height: 35px;
+        font-size: 19px;
+    }
+
+    .brand-name {
+        font-size: 20px;
+    }
+
+    .brand-name small {
+        font-size: 7px;
+    }
+
+    nav {
+        top: 68px;
+    }
+
+    .hero {
+        min-height: 720px;
+
+        padding: 65px 6%;
+
+        align-items: center;
+    }
+
+    .hero-bg {
+        background-position: 62% center;
+
+        background-image:
+            linear-gradient(
+                90deg,
+                rgba(10,12,10,0.95),
+                rgba(10,12,10,0.66)
+            ),
+            url('https://images.unsplash.com/photo-1534438327276-14e5300c3a48?auto=format&fit=crop&w=1200&q=85');
+    }
+
+    .hero h1 {
+        font-size: clamp(65px, 16vw, 90px);
+        line-height: 0.92;
+    }
+
+    .hero-content > p {
+        font-size: 12px;
+    }
+
+    .hero-buttons {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .hero-info {
+        flex-wrap: wrap;
+        gap: 20px;
+        margin-top: 45px;
+    }
+
+    .hero-info strong {
+        font-size: 23px;
+    }
+
+    .hero-info span {
+        font-size: 7px;
+    }
+
+    .hero-side-text {
+        display: none;
+    }
+
+    .section {
+        padding: 75px 6%;
+    }
+
+    .section h2,
+    .faq h2 {
+        font-size: 58px;
+    }
+
+    .two-col {
+        margin-top: 25px;
+    }
+
+    .lead {
+        font-size: 18px;
+    }
+
+    .stats {
+        grid-template-columns: 1fr 1fr;
+        margin-top: 45px;
+    }
+
+    .stats > div {
+        padding: 18px 12px;
+        border-bottom: 1px solid var(--border);
+    }
+
+    .stats > div:first-child {
+        padding-left: 12px;
+    }
+
+    .stats > div:nth-child(2) {
+        border-right: none;
+    }
+
+    .stats > div:nth-child(3) {
+        border-bottom: none;
+    }
+
+    .stats > div:last-child {
+        border-bottom: none;
+    }
+
+    .stats b {
+        font-size: 39px;
+    }
+
+    .stats span {
+        font-size: 7px;
+    }
+
+    .section-head {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .programs {
+        grid-template-columns: 1fr;
+    }
+
+    .program,
+    .program.large {
+        grid-column: auto;
+        height: 380px;
+    }
+
+    .manifesto {
+        min-height: 520px;
+        padding: 75px 6%;
+    }
+
+    .manifesto h2 {
+        font-size: clamp(55px, 13vw, 75px);
+    }
+
+    .trainers {
+        grid-template-columns: 1fr;
+        gap: 35px;
+    }
+
+    .trainer img {
+        height: 420px;
+    }
+
+    .pricing {
+        grid-template-columns: 1fr;
+    }
+
+    .price-card:last-child {
+        grid-column: auto;
+    }
+
+    .price-card {
+        padding: 30px 23px;
+    }
+
+    .trial {
+        padding: 75px 6%;
+        gap: 35px;
+    }
+
+    .trial-copy h2 {
+        font-size: 72px;
+    }
+
+    .booking {
+        padding: 22px;
+    }
+
+    .faq {
+        padding: 75px 6%;
+    }
+
+    .faqs summary {
+        font-size: 11px;
+    }
+
+    footer {
+        padding: 40px 6% 20px;
+    }
+
+    .footer-top {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 25px;
+    }
+
+    .footer-top h3 {
+        font-size: 22px;
+    }
+
+    .footer-bottom {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 15px;
+    }
+
+}
+
+
+/* SMALL MOBILE */
+
+@media (max-width: 380px) {
+
+    .hero h1 {
+        font-size: 59px;
+    }
+
+    .hero-info {
+        gap: 15px;
+    }
+
+    .hero-info strong {
+        font-size: 20px;
+    }
+
+    .section h2,
+    .faq h2 {
+        font-size: 49px;
+    }
+
+    .trial-copy h2 {
+        font-size: 60px;
+    }
+
+    .program {
+        height: 330px;
+    }
+
+}
+
+
+/* LANDSCAPE MOBILE */
+
+@media (max-height: 500px) and (orientation: landscape) {
+
+    .hero {
+        min-height: 600px;
+        height: auto;
+    }
+
+}
