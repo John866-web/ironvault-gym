@@ -9,7 +9,9 @@
 @import url('https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;500;600;700;800;900&family=DM+Sans:wght@400;500;600;700&display=swap');
 
 
-/* ROOT VARIABLES */
+/* =========================================
+   ROOT VARIABLES
+========================================= */
 
 :root {
     --bg: #10110f;
@@ -29,7 +31,9 @@
 }
 
 
-/* RESET */
+/* =========================================
+   RESET
+========================================= */
 
 * {
     margin: 0;
@@ -74,11 +78,13 @@ textarea {
 ========================================= */
 
 .announcement {
-    height: 32px;
+    min-height: 32px;
     display: flex;
     align-items: center;
     justify-content: center;
     gap: 8px;
+
+    padding: 5px 12px;
 
     background: var(--accent);
     color: #171a12;
@@ -94,8 +100,7 @@ textarea {
 ========================================= */
 
 .header {
-    height: 83px;
-
+    min-height: 83px;
     padding: 0 7%;
 
     display: flex;
@@ -107,10 +112,16 @@ textarea {
     z-index: 100;
 
     background: rgba(16,17,15,0.96);
-
     border-bottom: 1px solid var(--border);
 
     backdrop-filter: blur(15px);
+
+    transition: background 0.3s ease, box-shadow 0.3s ease;
+}
+
+.header.scrolled {
+    background: rgba(12,14,11,0.98);
+    box-shadow: 0 8px 30px rgba(0,0,0,0.3);
 }
 
 .brand {
@@ -127,7 +138,6 @@ textarea {
     place-items: center;
 
     border: 1px solid var(--accent);
-
     color: var(--accent);
 
     font-family: var(--heading);
@@ -151,7 +161,6 @@ textarea {
 
 .brand-name small {
     display: block;
-
     margin-top: 7px;
 
     color: var(--muted);
@@ -174,17 +183,17 @@ nav a {
     font-weight: 700;
     letter-spacing: 1px;
 
-    transition: 0.3s;
+    transition: color 0.3s ease;
 }
 
-nav a:hover {
+nav a:hover,
+nav a.nav-active:not(.nav-cta) {
     color: var(--accent);
 }
 
 nav .nav-cta {
     background: var(--accent);
     color: #171a12;
-
     padding: 13px 18px;
 
     transition: 0.3s;
@@ -214,7 +223,6 @@ nav .nav-cta:hover {
 
 .hero {
     min-height: 750px;
-
     height: calc(100vh - 115px);
 
     display: flex;
@@ -237,13 +245,11 @@ nav .nav-cta:hover {
             rgba(10,12,10,0.82) 40%,
             rgba(10,12,10,0.20)
         ),
-
         linear-gradient(
             0deg,
             rgba(10,12,10,0.7),
             transparent 55%
         ),
-
         url('https://images.unsplash.com/photo-1534438327276-14e5300c3a48?auto=format&fit=crop&w=2000&q=90');
 
     background-size: cover;
@@ -255,7 +261,6 @@ nav .nav-cta:hover {
 .hero-content {
     position: relative;
     z-index: 2;
-
     max-width: 720px;
 }
 
@@ -275,7 +280,6 @@ nav .nav-cta:hover {
 
     font-weight: 900;
     line-height: 0.88;
-
     letter-spacing: -1px;
 }
 
@@ -286,11 +290,9 @@ nav .nav-cta:hover {
 
 .hero-content > p {
     max-width: 430px;
-
     margin-top: 25px;
 
     color: #c3c5bc;
-
     font-size: 13px;
 }
 
@@ -303,7 +305,9 @@ nav .nav-cta:hover {
 }
 
 
-/* BUTTONS */
+/* =========================================
+   BUTTONS
+========================================= */
 
 .btn {
     display: inline-flex;
@@ -323,15 +327,12 @@ nav .nav-cta:hover {
     letter-spacing: 1.2px;
 
     cursor: pointer;
-
     transition: all 0.3s ease;
 }
 
 .btn:hover {
     background: var(--accent-hover);
-
     transform: translateY(-4px);
-
     box-shadow: 0 10px 30px rgba(199,243,107,0.15);
 }
 
@@ -357,7 +358,9 @@ nav .nav-cta:hover {
 }
 
 
-/* HERO INFORMATION */
+/* =========================================
+   HERO INFORMATION
+========================================= */
 
 .hero-info {
     display: flex;
@@ -380,7 +383,6 @@ nav .nav-cta:hover {
 
 .hero-info span {
     color: var(--muted);
-
     font-size: 8px;
     letter-spacing: 1.2px;
 }
@@ -410,7 +412,6 @@ nav .nav-cta:hover {
     color: #151811;
 
     padding: 14px 0;
-
     white-space: nowrap;
 }
 
@@ -468,7 +469,6 @@ nav .nav-cta:hover {
     grid-template-columns: 1.1fr 0.9fr;
 
     gap: 10%;
-
     margin-top: 35px;
 }
 
@@ -499,7 +499,9 @@ nav .nav-cta:hover {
 }
 
 
-/* STATISTICS */
+/* =========================================
+   STATISTICS
+========================================= */
 
 .stats {
     display: grid;
@@ -513,7 +515,6 @@ nav .nav-cta:hover {
 
 .stats > div {
     padding: 25px;
-
     border-right: 1px solid var(--border);
 }
 
@@ -537,7 +538,6 @@ nav .nav-cta:hover {
 
 .stats span {
     color: var(--muted);
-
     font-size: 8px;
     letter-spacing: 1.3px;
 }
@@ -562,7 +562,6 @@ nav .nav-cta:hover {
 .programs {
     display: grid;
     grid-template-columns: 1.3fr 1fr 1fr;
-
     gap: 16px;
 }
 
@@ -580,7 +579,6 @@ nav .nav-cta:hover {
     height: 100%;
 
     object-fit: cover;
-
     filter: brightness(0.72) saturate(0.75);
 
     transition: transform 0.6s ease;
@@ -614,7 +612,6 @@ nav .nav-cta:hover {
 
 .program small {
     color: var(--accent);
-
     font-size: 8px;
     letter-spacing: 1.5px;
 }
@@ -655,7 +652,6 @@ nav .nav-cta:hover {
             rgba(9,11,9,0.65),
             rgba(9,11,9,0.25)
         ),
-
         url('https://images.unsplash.com/photo-1583454110551-21f2fa2afe61?auto=format&fit=crop&w=1800&q=85');
 
     background-position: center;
@@ -689,7 +685,6 @@ nav .nav-cta:hover {
 .trainers {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
-
     gap: 20px;
 
     margin-top: 35px;
@@ -700,7 +695,6 @@ nav .nav-cta:hover {
     height: 370px;
 
     object-fit: cover;
-
     filter: grayscale(100%);
 
     transition: 0.5s;
@@ -720,7 +714,6 @@ nav .nav-cta:hover {
 
 .trainer small {
     color: var(--muted);
-
     font-size: 8px;
     letter-spacing: 1px;
 }
@@ -733,7 +726,6 @@ nav .nav-cta:hover {
 .pricing {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
-
     gap: 16px;
 
     margin-top: 40px;
@@ -745,7 +737,6 @@ nav .nav-cta:hover {
     padding: 30px 26px;
 
     background: #151713;
-
     border: 1px solid var(--border);
 
     transition: 0.3s;
@@ -778,7 +769,6 @@ nav .nav-cta:hover {
 
 .price-card > small {
     color: var(--accent);
-
     font-size: 8px;
     letter-spacing: 1px;
 }
@@ -845,13 +835,12 @@ nav .nav-cta:hover {
 
 
 /* =========================================
-   BMI / WORKOUT TOOLS
+   WORKOUT PLANNER TOOLS
 ========================================= */
 
 .tools {
     display: grid;
     grid-template-columns: 1fr 1fr;
-
     gap: 18px;
 
     margin-top: 35px;
@@ -896,7 +885,6 @@ nav .nav-cta:hover {
 .booking select,
 .booking textarea {
     display: block;
-
     width: 100%;
 
     margin-top: 7px;
@@ -936,11 +924,57 @@ nav .nav-cta:hover {
     line-height: 1.8;
 }
 
+.result.success {
+    border-left: 3px solid #84cc16;
+    padding: 14px;
+}
+
+.result.error {
+    border-left: 3px solid #ef4444;
+    padding: 14px;
+}
+
 .fine {
     margin-top: 14px;
 
     color: #85897e;
     font-size: 9px;
+}
+
+
+/* =========================================
+   WORKOUT OPTIONS
+========================================= */
+
+.workout-option {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    margin: 8px 8px 8px 0;
+    padding: 11px 16px;
+
+    background: #141612;
+    border: 1px solid #45493e;
+
+    color: var(--text);
+
+    font-size: 10px;
+    font-weight: 600;
+
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.workout-option:hover {
+    border-color: var(--accent);
+    color: var(--accent);
+}
+
+.workout-option.selected {
+    background: var(--accent);
+    border-color: var(--accent);
+    color: #10110f;
 }
 
 
@@ -953,7 +987,6 @@ nav .nav-cta:hover {
     grid-template-columns: 1fr 0.8fr;
 
     gap: 10%;
-
     padding: 100px 10%;
 
     background:
@@ -962,7 +995,6 @@ nav .nav-cta:hover {
             rgba(10,12,10,0.94),
             rgba(10,12,10,0.76)
         ),
-
         url('https://images.unsplash.com/photo-1534258936925-c58bed479fcb?auto=format&fit=crop&w=1600&q=85');
 
     background-position: center;
@@ -985,7 +1017,6 @@ nav .nav-cta:hover {
 
 .trial-copy p {
     max-width: 350px;
-
     margin-bottom: 18px;
 
     color: #c4c6bc;
@@ -995,7 +1026,6 @@ nav .nav-cta:hover {
 .booking {
     display: flex;
     flex-direction: column;
-
     gap: 3px;
 
     padding: 30px;
@@ -1034,13 +1064,11 @@ nav .nav-cta:hover {
     grid-template-columns: 0.9fr 1.1fr;
 
     gap: 10%;
-
     background: #151713;
 }
 
 .faqs details {
     padding: 18px 0;
-
     border-bottom: 1px solid var(--border);
 }
 
@@ -1053,7 +1081,6 @@ nav .nav-cta:hover {
     justify-content: space-between;
 
     list-style: none;
-
     cursor: pointer;
 
     font-size: 12px;
@@ -1066,7 +1093,6 @@ nav .nav-cta:hover {
 
 .faqs summary::after {
     content: "+";
-
     color: var(--accent);
     font-size: 17px;
 }
@@ -1089,7 +1115,6 @@ nav .nav-cta:hover {
 
 footer {
     padding: 50px 10% 20px;
-
     background: #0b0d0a;
 }
 
@@ -1102,7 +1127,6 @@ footer {
 
 .footer-top {
     padding-bottom: 40px;
-
     border-bottom: 1px solid var(--border);
 }
 
@@ -1114,20 +1138,17 @@ footer {
 
 .back-top {
     color: var(--accent);
-
     font-size: 8px;
     letter-spacing: 1px;
 }
 
 .footer-bottom {
     flex-wrap: wrap;
-
     gap: 15px;
 
     padding-top: 20px;
 
     color: #92958a;
-
     font-size: 8px;
     letter-spacing: 1px;
 }
@@ -1138,35 +1159,8 @@ footer {
 
 
 /* =========================================
-   END OF STYLE.CSS
+   ACCESSIBILITY & INTERACTION
 ========================================= */
-
-/* =========================================
-   NAVBAR SCROLL EFFECT
-========================================= */
-
-.header.scrolled {
-    background: rgba(12, 14, 11, 0.98);
-    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.3);
-    transition: all 0.3s ease;
-}
-
-/* =========================================
-   ACTIVE NAVIGATION
-========================================= */
-
-nav a.nav-active:not(.nav-cta) {
-    color: var(--accent);
-}
-
-/* NAVBAR TRANSITION */
-
-.header {
-    transition: background 0.3s ease, box-shadow 0.3s ease;
-}
-
-
-/* FINAL INTERACTION POLISH */
 
 button,
 .btn,
@@ -1183,21 +1177,15 @@ textarea:focus-visible {
     outline-offset: 4px;
 }
 
-.workout-option {
-    margin: 8px 8px 8px 0;
+button,
+a,
+input,
+select,
+textarea {
+    transition: all 0.3s ease;
 }
 
-.workout-option.selected {
-    background: var(--accent);
-    color: #10110f;
-}
 
-.result.success {
-    border-left: 3px solid #84cc16;
-    padding: 14px;
-}
-
-.result.error {
-    border-left: 3px solid #ef4444;
-    padding: 14px;
-}
+/* =========================================
+   END OF STYLE.CSS
+========================================= */
